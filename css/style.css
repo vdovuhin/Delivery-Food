@@ -1,0 +1,170 @@
+@charset "UTF-8";
+/* Підключення фрифтів */
+@import url(https://fonts.googleapis.com/css?family=Roboto:regular,700);
+/* Google Fonts (Plugin) */
+/* Локальне підключення шрифтів */
+@import url("reset.css");
+@font-face {
+  font-family: "Gilroy";
+  src: url("../fonts/Gilroy-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("../fonts/Gilroy-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("../fonts/Gilroy-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/* .... */
+/* Скидання стилів */
+/* Основні стилі */
+body {
+  font-family: "Roboto";
+  color: #595959;
+  font-size: 16px;
+}
+
+.wrapper {
+  min-height: 100%;
+  overflow: clip; /* clip */
+  display: flex;
+  flex-direction: column;
+}
+
+.wrapper > main {
+  flex-grow: 1;
+}
+
+/* --------------------- */
+[class*=__container] {
+  max-width: 1230px;
+  width: 100%;
+  margin: 0 auto;
+  padding-inline: 15px;
+}
+
+/* --------------------- */
+/* БЕМ елементі @import */
+.logo {
+  width: 100%;
+}
+.logo img {
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.social__link:hover {
+  opacity: 0.7;
+}
+
+/* Стилів header */
+.header {
+  padding-block: 45px 25px;
+}
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.header__logo {
+  width: 100px;
+}
+.header__logo img {
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.header__buttons {
+  display: flex;
+  gap: 8px;
+}
+.header__button {
+  padding: 8px 16px;
+  line-height: 1.4; /* 24/16 */
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+}
+.header__button img {
+  padding: 1px 2px;
+  width: 100%;
+}
+.header__button--login {
+  border: 1px solid #1890ff;
+  background-color: #1890ff;
+  color: #fff;
+}
+.header__button--basket {
+  border: 1px solid #595959;
+}
+.header__button:hover {
+  background-color: #6089af;
+}
+
+/* Стилів main */
+/* Стилів foote */
+.footer__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 36px;
+}
+.footer__menu {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.footer__link {
+  font-size: 18px;
+}
+.footer__link:hover {
+  text-decoration: underline;
+}
+.footer__social {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+}
+
+/* Стилів footer */
+.footer__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 36px;
+}
+.footer__menu {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.footer__link {
+  font-size: 18px;
+}
+.footer__link:hover {
+  text-decoration: underline;
+}
+.footer__social {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+}
