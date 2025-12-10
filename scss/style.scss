@@ -1,0 +1,84 @@
+@use "sass:math";
+/* Підключення фрифтів */
+@import url(https://fonts.googleapis.com/css?family=Roboto:regular,700);
+/* Google Fonts (Plugin) */
+
+
+@import "_mixins.scss";
+
+/* Локальне підключення шрифтів */
+@import "_fonts.scss";
+
+/* Скидання стилів */
+@import url("reset.css");
+
+/* Основні стилі */
+body {
+	font-family: "Roboto";	
+	color: #595959;
+	font-size: 16px;
+}
+.wrapper {
+	min-height: 100%;
+	overflow: clip; /* clip */
+
+	display: flex;
+	flex-direction: column;
+
+	// position: relative;
+	// z-index: 2;
+}
+.wrapper > main {
+	flex-grow: 1;
+}
+
+/* --------------------- */
+
+[class*="__container"] {
+	max-width: 1230px;
+	width: 100%;
+	margin: 0 auto;
+	padding-inline: 15px;
+}
+// [class*="--margin"] {
+// 	margin-bottom: 20px;
+// }
+
+// .page {
+// 	padding-block: 15px;
+// }
+/* --------------------- */
+/* БЕМ елементі @import */
+@import "_common.scss";
+/* Стилів header */
+@import "_header.scss";
+/* Стилів main */
+@import "_main.scss";
+
+/* Стилів foote */
+
+@import "_footer.scss";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Стилів footer */
+@import "_footer.scss";

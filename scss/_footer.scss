@@ -1,0 +1,37 @@
+.footer {
+	// .footer__container
+	&__container {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 36px;
+	}
+	// .footer__logo
+	&__logo {
+	}
+	// .footer__menu
+	&__menu {
+		flex-grow: 1;
+		display: flex;
+		align-items: center;
+
+		gap: 15px;
+	}
+	// .footer__item
+	&__item {
+	}
+	// .footer__link
+	&__link {
+		font-size: 18px;
+		&:hover {
+			text-decoration: underline;
+		}
+	}
+	// .footer__social
+	&__social {
+		display: flex;
+		align-items: center;
+		gap: 21px;
+	}
+}
