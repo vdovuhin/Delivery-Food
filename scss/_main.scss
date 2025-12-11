@@ -1,15 +1,16 @@
 .page {
 	background-color: #f8f8f8;
 	// .page__rests
-	&__rests {
+	&__hero {
 		margin-block-end: 56px;
 	}
-	// .page__goods
-	&__goods {
+	// .page__rests
+	&__rests {
+		margin-block-end: 91px;
 	}
 }
 //========================================================================================================================================================
-.rests {
+.hero {
 	// .rests__container
 	&__container {
 		border-radius: 10px;
@@ -52,7 +53,7 @@
 	}
 }
 //========================================================================================================================================================
-.goods {
+.rests {
 	// .goods__container
 	&__container {
 	}
@@ -63,38 +64,169 @@
 		justify-content: space-between;
 		gap: 20px;
 		flex-wrap: wrap;
+		&:not(:last-child) {
+			margin-block-end: 40px;
+		}
 	}
-	// .goods__titel
-	&__titel {
-		font-size: 39px;
-		font-weight: 700;
-		color: #000;
+
+	// .rests__cards
+	&__cards {
 	}
-&__icon-input{
-	position: relative;
-	width: 25.5%; /* 306/1200 */
-	&::before{
-		content:'';
-		background: url(/img/svg/search.svg) no-repeat;
-		width: 20px;
-		height: 20px;
-		position: absolute;
-		left: 10px;
-		top: 25%;
+	// .rests__card
+	&__card {
 	}
 }
-	// .goods__input
-	&__input {
-		padding-block: 5px;
-		padding-inline-start: 32px;
-	
-		border: 1px solid #d9d9d9;
-		border-radius: 2px;
-		//ax-width: 306px;
-		
-		&::placeholder {
-			line-height: 150%;
-			color: #bfbfbf;
+.card-restr {
+	// .card-restr__img-link
+	&__img-link {
+		border-radius: 7px 7px 0 0;
+		width: 100%;
+
+		overflow: hidden;
+		img {
+			width: 100%;
+			object-fit: contain;
 		}
+		&:hover {
+			opacity: 0.7;
+		}
+	}
+	// .card-restr__body
+	&__body {
+		padding: 21px 23px 35px 24px;
+		background-color: #fff;
+	}
+	// .card-restr__content
+	&__content {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		&:not(:last-child) {
+			margin-block-end: 10px;
+		}
+	}
+	// .card-restr__titel
+	&__titel {
+		font-weight: 700;
+		font-size: 24px;
+		line-height: 1.33;
+		color: #000;
+	}
+	// .card-restr__clok
+	&__clok {
+		padding: 1px 8px;
+		background-color: #000;
+		border-radius: 2px;
+
+		font-size: 12px;
+		line-height: 1.67;
+		color: #fff;
+		text-align: center;
+	}
+}
+//========================================================================================================================================================
+//goods
+//========================================================================================================================================================
+.goods-page {
+	background: linear-gradient(180deg, rgba(245, 245, 245, 0) 1.04%, #f5f5f5 100%);
+	// .goods-page__goods
+	&__goods {
+		padding-block: 45px;
+	}
+}
+.goods {
+	// .goods__container
+	&__container {
+		padding-block: 45px;
+	}
+	// .goods__content
+	&__content {
+		display: flex;
+		column-gap: 30px;
+		align-items: center;
+		margin-block-end: 44px;
+	}
+	// .goods__cards
+	&__cards {
+	}
+	// .goods__card
+	&__card {
+		border-radius: 7px;
+		box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.05);
+	}
+}
+
+.card-goods {
+	// .card-goods__img-link
+	&__img-link {
+		border-radius: 7px 7px 0 0;
+		width: 100%;
+		overflow: hidden;
+		img {
+			width: 100%;
+			object-fit: contain;
+		}
+		&:hover {
+			opacity: 0.7;
+		}
+	}
+	// .card-goods__body
+	&__body {
+		padding: 25px 23px 30px 24px;
+	}
+	// .card-goods__content
+	&__content {
+		&:not(:last-child) {
+			margin-block-end: 25px;
+		}
+	}
+	// .card-goods__titel
+	&__titel {
+		font-size: 24px;
+		line-height: 1.33;
+		color: #000;
+		&:not(:last-child) {
+			margin-block-end: 10px;
+		}
+	}
+	// .card-goods__text
+	&__text {
+		font-size: 18px;
+		color: #8c8c8c;
+	}
+	// .card-goods__action
+	&__action {
+		display: flex;
+		align-items: center;
+		column-gap: 30px;
+	}
+	// .card-goods__button
+	&__button {
+		border-radius: 2px;
+		padding: 8px 16px;
+		background: #1890ff;
+		color: #fff;
+		line-height: 1.5;
+		display: flex;
+		align-items: center;
+		gap: 4px;
+		&::after {
+			content: "";
+			text-align: center;
+			background: url(/img/goods/basket.svg) no-repeat;
+			width: 16px;
+			height: 16px;
+			color: #fff;
+		}
+		&:hover {
+			opacity: 0.7;
+		}
+	}
+	// .card-goods__price
+	&__price {
+		font-weight: 700;
+		font-size: 20px;
+		line-height: 1.6;
+		color: #000;
 	}
 }
